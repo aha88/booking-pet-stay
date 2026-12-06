@@ -83,8 +83,8 @@ export default function HeroSection() {
           <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200/90 shadow-xl sm:shadow-2xl bg-white group">
             <div className="aspect-[16/10] sm:aspect-[16/9] w-full relative">
               <Image 
-                src="/images/pet-hero-banner.jpg" 
-                alt="Happy Golden Retriever and Calico Cat at modern pet clinic"
+                src="/images/cat-banner.jpg" 
+                alt="cat image banner"
                 fill
                 priority
                 className="object-cover object-center group-hover:scale-[1.01] transition-transform duration-700"
